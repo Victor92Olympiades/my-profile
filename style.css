@@ -1,0 +1,200 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* FOND GLOBAL (léger, pas agressif) */
+body {
+    font-family: 'Inter', sans-serif;
+    background: #eef1f6;
+    padding: 50px 20px;
+}
+
+/* CONTAINER */
+.container {
+    max-width: 900px;
+    margin: auto;
+    background: white;
+    padding: 50px;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    text-align: center;
+}
+
+/* TITRE PRINCIPAL */
+h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 3rem;
+    font-weight: 800;
+    color: #111;
+    margin-bottom: 20px;
+}
+
+/* IMAGE */
+img {
+    width: 220px;
+    border-radius: 50%;
+    margin: 25px auto;
+    display: block;
+    border: 4px solid #1a73e8;
+}
+
+/* TEXTE */
+p {
+    font-size: 1.15rem;
+    color: #444;
+    margin-bottom: 25px;
+    line-height: 1.6;
+}
+
+/* SOUS-TITRES */
+h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.8rem;
+    margin-top: 40px;
+    color: #1a73e8;
+}
+
+/* PETITE LIGNE DESIGN */
+h2::after {
+    content: "";
+    display: block;
+    width: 50px;
+    height: 3px;
+    background: #1a73e8;
+    margin: 10px auto;
+}
+
+/* LIEN PRINCIPAL */
+a {
+    display: inline-block;
+    margin: 20px 0;
+    padding: 12px 25px;
+    background: #1a73e8;
+    color: white;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: 0.25s;
+}
+
+a:hover {
+    background: #155ab6;
+}
+
+/* SECTION JOIN */
+.join-section {
+    margin-top: 50px;
+}
+
+/* BOUTONS */
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 15px;
+}
+
+/* BOUTONS RONDS */
+.btn {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 22px;
+    color: white;
+    transition: 0.25s;
+}
+
+/* COULEURS */
+.linkedin {
+    background: #0077b5;
+}
+
+.instagram {
+    background: linear-gradient(45deg, #f58529, #dd2a7b, #8134af);
+}
+
+/* HOVER CLEAN */
+.btn:hover {
+    transform: translateY(-4px);
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+    .container {
+        padding: 30px;
+    }
+
+    h1 {
+        font-size: 2.2rem;
+    }
+
+    .buttons {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+
+/* HOBBIES SCROLL HORIZONTAL */
+.hobbies-container {
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+    padding: 20px 0;
+    scroll-snap-type: x mandatory;
+}
+
+/* Cartes */
+.card {
+    min-width: 250px;
+    background: #f8f9fc;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: left;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    scroll-snap-align: start;
+    transition: 0.3s;
+}
+
+/* Titres des cartes */
+.card h3 {
+    font-family: 'Playfair Display', serif;
+    margin-bottom: 10px;
+    color: #1a73e8;
+}
+
+/* Hover léger */
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* Scroll plus clean */
+.hobbies-container::-webkit-scrollbar {
+    height: 6px;
+}
+
+.hobbies-container::-webkit-scrollbar-thumb {
+    background: #ccc;
+    border-radius: 10px;
+}
+
+/* Centrage global des textes */
+h1, h2, p {
+    text-align: center;
+}
+
+.container > a {
+    display: block !important;
+    margin: 20px auto !important;
+    width: fit-content;
+}
+
+body > a {
+    display: block;
+    margin: 20px auto;
+    width: fit-content;
+}
